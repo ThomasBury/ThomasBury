@@ -1,52 +1,66 @@
 <p align="center">
-  <img src="./adventure-banner.png" width="840" alt="Pixel art of a forest path crossing a stone bridge toward a hilltop observatory.">
+  <img src="./adventure-banner.png" width="720" alt="Pixel art of a forest path crossing a stone bridge toward a hilltop observatory.">
 </p>
 
 # Thomas Bury
 
-I work on insurance pricing and build Python tools for machine learning. My
-background is in physics and economics.
+I'm a machine learning and AI engineer with a PhD in physics and a background in
+quantitative finance. I build statistical models, ML systems, LLM applications
+and open-source Python tools.
 
-## Insurance pricing
+I'm particularly interested in scientific computing and in making development
+environments and AI workflows reproducible.
 
-- Fit a non-life pricing model, check its calibration, and export a tariff with
-  [Azoic](https://github.com/ThomasBury/azoic).
-  [![Install Azoic][install-azoic-badge]](https://github.com/ThomasBury/azoic#install)
-- On French motor insurance data, I compare modelling claim frequency and
-  severity separately with modelling claim cost directly.
-  [Pure-premium pricing tutorial](https://github.com/ThomasBury/nonlife-pureprem)
+## Machine learning & statistical modelling
 
-## ML engineering
+- **[ARFS](https://github.com/ThomasBury/arfs)** - All-relevant feature selection
+  and feature engineering for tabular machine learning.
+  [Documentation](https://arfs.readthedocs.io/en/latest/).
+- **[Azoic](https://github.com/ThomasBury/azoic)** - A Python library for non-life
+  insurance pricing, from model fitting and calibration to tariff export.
+- **[Pure-premium pricing](https://github.com/ThomasBury/nonlife-pureprem)** -
+  A comparison of frequency-severity and direct claim-cost models on French motor
+  insurance data.
 
-- Find which columns carry useful signal in tabular data with
-  [ARFS](https://arfs.readthedocs.io/en/latest/).
-- The tennis forecast starts on paper. Then you compare models, serve a forecast,
-  and decide whether to release a candidate.
-  [AceBet MLOps course](https://github.com/ThomasBury/mlops-uv/blob/main/course/README.md)
+## ML engineering & reproducibility
 
-## LLM applications and agent tools
+- **[AceBet](https://github.com/ThomasBury/mlops-uv/blob/main/course/README.md)** -
+  An MLOps course built around tennis forecasting. It covers probability
+  modelling, temporal validation, model serving, monitoring and release decisions.
+- **[mlops-dotfiles](https://github.com/ThomasBury/mlops-dotfiles)** - Reproducible
+  Debian and Ubuntu development environments with pinned toolchains, shared AI
+  assistant configurations and reusable agent workflows.
 
-- I built a glossary service that uses an LLM to extract and explain financial
-  terms. Proposed entries go through review before joining the glossary.
-  [Terminus](https://github.com/ThomasBury/terminus)
-- Hand an agent selected source files as Markdown, with a record of where they
-  came from and what was left out. [Pyragify](https://github.com/ThomasBury/pyragify)
+## Applied AI & agent tooling
 
-## Scientific visualization
+- **[Pyragify](https://github.com/ThomasBury/pyragify)** - Markdown exports of
+  selected repository files for LLMs and coding agents, with a record of what
+  was included and skipped.
+- **[Terminus](https://github.com/ThomasBury/terminus)** - An LLM-powered
+  financial glossary with structured term extraction and human review.
+- **[Amaterasu](https://github.com/ThomasBury/amaterasu)** - Portable agent
+  skills for critical reasoning, evidence-based review, writing and explanation.
 
-- Check whether a colour map creates false boundaries or hides detail.
-  [scicomap](https://scicomap.readthedocs.io/en/latest/)
-- Compare observed and predicted rates across areas using the same colour scale.
-  [Geomapviz](https://github.com/ThomasBury/geomapviz)
+## Scientific computing & visualization
 
-## Writing and research
+- **[scicomap](https://github.com/ThomasBury/scicomap)** - Tools for assessing,
+  correcting and standardizing scientific colour maps.
+  [Documentation](https://scicomap.readthedocs.io/en/latest/).
+- **[Geomapviz](https://github.com/ThomasBury/geomapviz)** - Maps for comparing
+  observed and predicted rates across areas on a shared colour scale.
 
-I wrote about [what the Event Horizon Telescope can teach us about colour maps](https://medium.com/data-science/your-colour-map-is-bad-heres-how-to-fix-it-lessons-learnt-from-the-event-horizon-telescope-b82523f09469).
-More of my writing is on [Medium](https://bury-thomas.medium.com/). My PhD
-research looked at [collective behaviour in the stock market](https://arxiv.org/abs/1403.5179).
+## Writing & research
+
+- [Stop Rebuilding Your Development Environment: Git, Chezmoi and Portable Dotfiles](https://bury-thomas.medium.com/why-not-just-commit-your-dotfiles-to-git-dotfiles-management-d33574afcaad)
+- [One Configuration for All Your AI Assistants](https://bury-thomas.medium.com/one-configuration-for-all-your-ai-assistants-450a27dfe9a4)
+- [What the Event Horizon Telescope can teach us about colour maps](https://medium.com/data-science/your-colour-map-is-bad-heres-how-to-fix-it-lessons-learnt-from-the-event-horizon-telescope-b82523f09469)
+
+More articles on [Medium](https://bury-thomas.medium.com/).
+
+My doctoral research explored
+[collective behaviour in the stock market](https://arxiv.org/abs/1403.5179)
+using methods from statistical physics.
 
 <p align="center">
   <img src="./bender.gif" width="100" height="125" alt="Bender">
 </p>
-
-[install-azoic-badge]: https://img.shields.io/badge/Install%20Azoic-38634C?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNCIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48cGF0aCBmaWxsPSIjZjRjNzc4IiBkPSJNNiAxaDJ2NWg0djJoLTJ2Mkg4djJINnYtMkg0VjhIMlY2aDR6Ii8%2BPC9zdmc%2B
