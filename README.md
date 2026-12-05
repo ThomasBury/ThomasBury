@@ -4,7 +4,7 @@
 
 # Thomas Bury
 
-I'm a machine learning and AI engineer with a PhD in physics and a background in
+I'm a machine learning and DS engineer with a PhD in physics and a background in
 quantitative finance. I build statistical models, ML systems, LLM applications
 and open-source Python tools.
 
